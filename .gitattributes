@@ -1,0 +1,4 @@
+DockerDesktop filter=lfs diff=lfs merge=lfs -text
+README.txt filter=lfs diff=lfs merge=lfs -text
+swap.img filter=lfs diff=lfs merge=lfs -text
+data.img.raw filter=lfs diff=lfs merge=lfs -text
